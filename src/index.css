@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #231005;
+  --color-primary-light: #3b2416;
+  --color-secondary: #855326;
+  --color-secondary-light: #febb86;
+  --color-secondary-container: #ffdcc3;
+  --color-tertiary: #755b00;
+  --color-tertiary-container: #cea62c;
+  --color-on-tertiary-container: #4f3d00;
+  --color-brand-gold: #cea62c;
+  
+  --color-app-bg: #fef9f2;
+  --color-app-surface: #fef9f2;
+  --color-surface-dim: #ded9d3;
+  --color-surface-container: #f2ede6;
+  --color-surface-container-low: #f8f3ec;
+  --color-surface-container-high: #ece7e1;
+  --color-surface-container-highest: #e7e2db;
+  
+  --color-text-main: #1d1c17;
+  --color-text-variant: #4f453f;
+  
+  --font-serif-header: "Playfair Display", serif;
+  --font-serif-pullquote: "EB Garamond", serif;
+  --font-sans-body: "Inter", sans-serif;
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-sans-body);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif-header);
+}
+
+.font-serif-quote {
+  font-family: var(--font-serif-pullquote);
+}
+
+.grainy-overlay {
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+/* Custom scrollbar for brand luxury style */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fef9f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #855326;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #231005;
+}

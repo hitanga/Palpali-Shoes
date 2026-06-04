@@ -1,0 +1,6 @@
+{
+  "name": "Palpali Shoes",
+  "description": "Handcrafted luxury leather shoes inspired by Palpali heritage and made with passion in Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
